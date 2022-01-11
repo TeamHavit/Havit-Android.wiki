@@ -28,7 +28,7 @@
 
 ### 2.1. Branch Naming Rule
 
-Branch를 생성하기 전 Issue를 먼저 작성한다. `<Prefix>/<Issue_Number>-<Description>` 의 양식을 따른다.
+Branch를 생성하기 전 Issue를 먼저 작성한다. `<Prefix>/<Description>` 의 양식을 따른다.
 
 <br/>
 
