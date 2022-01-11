@@ -35,5 +35,5 @@
 
 ### 2.2. Commit Example
 
-- `[FEAT] #11 - google login`
+- `[FEAT] google login (#11)`
 
