@@ -8,7 +8,6 @@
 
 ```
 ## 📝 DESCRIPTION
-###  Describe issue here
 -  Date :
 ## ☑️ TODO
 - [ ] TODO 1
@@ -22,7 +21,7 @@
 ### 2.1. Commit Rule
 
 ```
-[<Prefix>] <Issue_Number> - <Description>
+[<Prefix>] <Description> (Issue_Number)
 ```
 
 - **FIX** : 버그, 오류 해결
