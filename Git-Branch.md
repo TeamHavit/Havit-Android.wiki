@@ -37,5 +37,4 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. `<Prefix>/<Description>
 - `main` : 개발이 완료된 산출물이 저장될 공간
 - `develop` : feature 브랜치에서 구현된 기능들이 merge될 브랜치
 - `feature` : 기능을 개발하는 브랜치, 레이아웃별로 브랜치를 생성하여 기능을 개발한다
-- `fix` : 버그를 수정하는 브랜치
 
